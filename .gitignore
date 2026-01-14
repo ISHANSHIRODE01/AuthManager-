@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+python_service/venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+
+# Secrets & Local State
+python_service/credentials/
+python_service/processed_state.json
+
+# System
+.DS_Store
+Thumbs.db
